@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="100.0" prefWidth="400.0" style="-fx-border-color: black;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:id="anchorPaneMain" fx:controller="org.example.lab4.controller.ToolsBarController">
+   <children>
+      <Button layoutX="176.0" layoutY="20.0" mnemonicParsing="false" text="Сбросить выполнение программы" onMouseClicked="#resetProgram" />
+      <Button layoutX="15.0" layoutY="20.0" mnemonicParsing="false" onMouseClicked="#openAddWindow" text="Добавить инструкцию" />
+      <Button layoutX="14.0" layoutY="58.0" mnemonicParsing="false" text="Выполнить программу" onMouseClicked="#executeProgram" />
+      <Button layoutX="174.0" layoutY="58.0" mnemonicParsing="false" text="Выполнить очередную инструкцию" onMouseClicked="#execNext" />
+   </children>
+</AnchorPane>

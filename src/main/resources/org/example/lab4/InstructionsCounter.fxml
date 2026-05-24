@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="150.0" prefWidth="400.0" style="-fx-border-color: black;" xmlns="http://javafx.com/javafx/25" fx:controller="org.example.lab4.controller.InstructionCounterController" fx:id="vboxMain" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label alignment="CENTER" prefHeight="30.0" prefWidth="400.0" text="Частота появления инструкций">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <ScrollPane prefHeight="120.0" prefWidth="400.0">
+         <content>
+            <VBox prefHeight="115.0" prefWidth="380.0" />
+         </content>
+      </ScrollPane>
+   </children>
+</VBox>
